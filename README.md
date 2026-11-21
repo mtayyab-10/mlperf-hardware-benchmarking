@@ -1,14 +1,26 @@
-# Latency vs. Throughput Under MLPerf Inference Scenarios
-### ResNet-50, Transformer, and LSTM on CPU, GPU, TPU, and NPU
+<div align="center">
+
+# MLPerf Hardware Benchmarking
+### Cross-Architecture Evaluation of AI Inference Across CPU, GPU, TPU, and Mobile NPU
+
+[![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Framework](https://img.shields.io/badge/Framework-JAX%20%7C%20Keras%203-FF6F00?style=flat-square&logo=keras&logoColor=white)](https://keras.io/)
+[![Benchmark](https://img.shields.io/badge/Benchmark-MLPerf%20Inference-00599C?style=flat-square)](https://mlcommons.org/)
+[![Hardware](https://img.shields.io/badge/Hardware-Xeon%20%7C%20T4%20%7C%20TPUv5e%20%7C%20Hexagon%20HTP-4B0082?style=flat-square)]()
+[![Course](https://img.shields.io/badge/Course-CS--304%20Comp%20Arch-2ea44f?style=flat-square)](https://cfd.nu.edu.pk/)
+
+<br>
 
 **Course:** CS-304 Computer Architecture (Fall 2026)  
 **Institution:** FAST National University of Computer and Emerging Sciences (NUCES), CFD Campus  
 **Student:** Muhammad Tayyab (<mtayyabams@gmail.com>)  
 **Foundational Paper:** V. J. Reddi et al., *"MLPerf Inference Benchmark,"* in *Proc. ACM/IEEE 47th Annual Int. Symp. Computer Architecture (ISCA)*, 2020, pp. 446–459.
 
+</div>
+
 ---
 
-## What This Project Is About
+## 🎯 What This Project Is About
 
 This is my semester project for Computer Architecture. The primary objective was to empirically evaluate and compare identical AI workloads across four fundamentally distinct computer architecture paradigms—measuring how execution pipelines, memory hierarchies, and hardware accelerators behave in practice rather than solely relying on theoretical spec sheets.
 
@@ -25,7 +37,7 @@ The three representative deep learning models evaluated:
 
 ---
 
-## Main Empirical Findings
+## 📊 Main Empirical Findings
 
 1. **CPU Outperforms GPU for LSTM at Single-Stream (Batch = 1) by 2.4×:**
    For a sequential 673K-parameter recurrent model at batch size 1, CPU latency is **0.833 ms** compared to the GPU's **2.020 ms**. The entire model weights and hidden states fit comfortably within the CPU's large L3 cache, whereas the GPU suffers from kernel launch latency and low warp occupancy. The GPU only achieves crossover between batch 4 and batch 8, scaling to **5.94×** speedup at batch 32 once batching amortizes dispatch overhead.
@@ -68,7 +80,7 @@ The three representative deep learning models evaluated:
 
 ---
 
-## Offline Throughput vs. Batch Size (samples/s)
+## 📈 Offline Throughput vs. Batch Size (samples/s)
 
 **ResNet-50 (Vision CNN):**
 
@@ -128,10 +140,10 @@ The three representative deep learning models evaluated:
 
 ---
 
-## Repository Structure
+## 📁 Project Structure
 
 ```
-.
+ca_project/
 ├── README.md                              # Main project documentation & reproducibility guide
 ├── .gitignore                             # Git exclusion rules
 │
@@ -194,7 +206,7 @@ The three representative deep learning models evaluated:
 
 ---
 
-## How to Reproduce
+## 🛠️ How to Reproduce
 
 ### 1. Environment Setup
 
@@ -228,7 +240,7 @@ Open the following notebooks directly in Google Colab with the appropriate hardw
 
 ---
 
-## Academic Integrity & Declaration of AI Assistance
+## 🛡️ Academic Integrity & Declaration of AI Assistance
 
 All experimental benchmarks in this project were configured, executed, and collected independently by the author across Google Colab (Intel Xeon CPU, NVIDIA Tesla T4 GPU, Google Cloud TPU v5e) and Qualcomm AI Hub Workbench (Qualcomm Hexagon NPU on a physical Samsung Galaxy S24). All quantitative metrics, throughput figures, and latency percentiles are directly grounded in the raw CSV and JSON telemetry files included in this repository.
 
@@ -247,7 +259,7 @@ All experimental runs, empirical findings, and architectural conclusions represe
 
 ---
 
-## References
+## 📚 References
 
 1. V. J. Reddi et al., "MLPerf Inference Benchmark," *Proc. ACM/IEEE 47th Annual Int. Symp. Computer Architecture (ISCA)*, 2020, pp. 446–459.
 2. N. P. Jouppi et al., "In-Datacenter Performance Analysis of a TPU," *Proc. 44th Annual Int. Symp. Computer Architecture (ISCA)*, 2017, pp. 1–12.
@@ -259,7 +271,7 @@ All experimental runs, empirical findings, and architectural conclusions represe
 
 ---
 
-## Author
+## 👤 Author
 
 ### Muhammad Tayyab
 **FAST National University of Computer and Emerging Sciences (NUCES), CFD Campus**  
