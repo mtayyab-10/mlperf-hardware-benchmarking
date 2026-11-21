@@ -12,10 +12,8 @@ env/
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 
-# Draft markdown files & presentation
+# Ignored deliverables & drafts (as requested)
 research_paper.md
-architecture_comparison_table.md
-cpu_int8_peak_calculation.md
 presentation/
 presentation_slides.pptx
 CA_project_presentation.pptx
