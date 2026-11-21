@@ -1,0 +1,28 @@
+# Python & Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+venv/
+env/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Draft markdown files & presentation
+research_paper.md
+architecture_comparison_table.md
+cpu_int8_peak_calculation.md
+presentation/
+presentation_slides.pptx
+CA_project_presentation.pptx
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

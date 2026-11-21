@@ -1,0 +1,22 @@
+device,model,precision,params,param_bytes_fp32,xla_flops_per_sample_batch1,analytic_flops_per_sample,peak_memory_bytes_so_far,memory_kind,weights_used
+CPU,resnet50,fp32,25636712,102546848,7496501248.0,,2335985664,CPU: peak resident memory of the whole process,
+CPU,resnet50,fp16,25636712,102546848,,,2335985664,CPU: peak resident memory of the whole process,
+CPU,resnet50,bf16,25636712,102546848,,,2335985664,CPU: peak resident memory of the whole process,
+CPU,transformer,fp32,5770497,23081988,1435494400.0,1422131712.0,2335985664,CPU: peak resident memory of the whole process,transformer_shared.npz
+CPU,transformer,fp16,5770497,23081988,,,2394890240,CPU: peak resident memory of the whole process,transformer_shared.npz
+CPU,transformer,bf16,5770497,23081988,,,2394890240,CPU: peak resident memory of the whole process,transformer_shared.npz
+CPU,lstm,fp32,673089,2692356,81525.0,13107328.0,2394890240,CPU: peak resident memory of the whole process,lstm_shared.npz
+GPU,resnet50,fp32,25636712,102546848,41717260.0,,1634264832,device memory (peak_bytes_in_use),
+GPU,resnet50,fp16,25636712,102546848,,,1634264832,device memory (peak_bytes_in_use),
+GPU,resnet50,bf16,25636712,102546848,,,1634264832,device memory (peak_bytes_in_use),
+GPU,transformer,fp32,5770497,23081988,14739491.0,1422131712.0,1634264832,device memory (peak_bytes_in_use),transformer_trained_GPU.npz
+GPU,transformer,fp16,5770497,23081988,,,1634264832,device memory (peak_bytes_in_use),transformer_trained_GPU.npz
+GPU,transformer,bf16,5770497,23081988,,,1634264832,device memory (peak_bytes_in_use),transformer_trained_GPU.npz
+GPU,lstm,fp32,673089,2692356,80501.0,13107328.0,1634264832,device memory (peak_bytes_in_use),lstm_trained_GPU.npz
+TPU,resnet50,fp32,25636712,102546848,8496669696.0,,561488896,device memory (peak_bytes_in_use),
+TPU,resnet50,fp16,25636712,102546848,,,584695808,device memory (peak_bytes_in_use),
+TPU,resnet50,bf16,25636712,102546848,,,584695808,device memory (peak_bytes_in_use),
+TPU,transformer,fp32,5770497,23081988,1443988224.0,1422131712.0,584695808,device memory (peak_bytes_in_use),transformer_shared.npz
+TPU,transformer,fp16,5770497,23081988,,,584695808,device memory (peak_bytes_in_use),transformer_shared.npz
+TPU,transformer,bf16,5770497,23081988,,,584695808,device memory (peak_bytes_in_use),transformer_shared.npz
+TPU,lstm,fp32,673089,2692356,82254.0,13107328.0,584695808,device memory (peak_bytes_in_use),lstm_shared.npz
