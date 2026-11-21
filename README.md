@@ -8,12 +8,8 @@
 [![Benchmark](https://img.shields.io/badge/Benchmark-MLPerf%20Inference-00599C?style=flat-square)](https://mlcommons.org/)
 [![Hardware](https://img.shields.io/badge/Hardware-Xeon%20%7C%20T4%20%7C%20TPUv5e%20%7C%20Hexagon%20HTP-4B0082?style=flat-square)]()
 [![Course](https://img.shields.io/badge/Course-CS--304%20Comp%20Arch-2ea44f?style=flat-square)](https://cfd.nu.edu.pk/)
-
 <br>
 
-**Course:** CS-304 Computer Architecture (Fall 2026)  
-**Institution:** FAST National University of Computer and Emerging Sciences (NUCES), CFD Campus  
-**Student:** Muhammad Tayyab (<mtayyabams@gmail.com>)  
 **Foundational Paper:** V. J. Reddi et al., *"MLPerf Inference Benchmark,"* in *Proc. ACM/IEEE 47th Annual Int. Symp. Computer Architecture (ISCA)*, 2020, pp. 446–459.
 
 </div>
