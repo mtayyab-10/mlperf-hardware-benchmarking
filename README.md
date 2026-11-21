@@ -3,7 +3,7 @@
 
 **Course:** CS-304 Computer Architecture (Fall 2026)  
 **Institution:** FAST National University of Computer and Emerging Sciences (NUCES), CFD Campus  
-**Student:** Muhammad Tayyab (i240613)  
+**Student:** Muhammad Tayyab (<mtayyabams@gmail.com>)  
 **Foundational Paper:** V. J. Reddi et al., *"MLPerf Inference Benchmark,"* in *Proc. ACM/IEEE 47th Annual Int. Symp. Computer Architecture (ISCA)*, 2020, pp. 446–459.
 
 ---
@@ -34,7 +34,7 @@ The three representative deep learning models evaluated:
    For ResNet-50 INT8 inference, the Hexagon NPU delivers ~134.1 samples/Joule (at 5 W) compared to the TPU's 5.43–8.15 samples/Joule (at 100–150 W TDP). However, workload portability remains a major constraint: while ResNet-50 offloaded 100% of its operators (125/125) to the NPU runtime, the LSTM experienced complete fallback (0/31 operators offloaded) to the host mobile CPU due to dynamic recurrent loops.
 
 3. **TPU BF16 Delivers Higher Throughput Without Numerical Degradation:**
-   On TPU v5e, Bfloat16 (BF16) achieved a **4.88×** speedup over FP32 with 0.0% accuracy degradation (97.6% Top-1 accuracy preserved). Conversely, GPU FP16 yielded a 3.12× speedup but suffered a 1.6% accuracy degradation (dropping to 96.0%). BF16 maintains the full 8-bit dynamic dynamic range of FP32, preventing gradient and activation underflow during inference.
+   On TPU v5e, Bfloat16 (BF16) achieved a **4.88×** speedup over FP32 with 0.0% accuracy degradation (97.6% Top-1 accuracy preserved). Conversely, GPU FP16 yielded a 3.12× speedup but suffered a 1.6% accuracy degradation (dropping to 96.0%). BF16 maintains the full 8-bit dynamic range of FP32, preventing gradient and activation underflow during inference.
 
 ### Single-Stream Latency Summary (Batch = 1, Median)
 
@@ -43,6 +43,12 @@ The three representative deep learning models evaluated:
 | **ResNet-50** | 215.27 | 6.12 | **1.23** | 1.49 (INT8) |
 | **Transformer** | 30.06 | 1.09 | **0.335** | Unsupported |
 | **LSTM** | **0.833** | 2.020 | **0.312** | 2.546 (CPU fallback) |
+
+<p align="center">
+  <img src="task3_ai_workloads/task3_plots/fig1_single_stream_latency.png" alt="Figure 1: Single-Stream Latency Across Four Hardware Architectures" width="750"/>
+  <br>
+  <em>Figure 1: Single-stream latency (ms, log-scale) for ResNet-50, Transformer, and LSTM on CPU, GPU, TPU, and mobile NPU.</em>
+</p>
 
 ---
 
@@ -82,6 +88,12 @@ The three representative deep learning models evaluated:
 | **8** | 2,477.9 | **3,013.4** | **1.22×** | **← Empirical Crossover Point** |
 | 32 | 1,562.9 | **9,278.8** | **5.94×** | GPU Massive Parallel Scaling |
 
+<p align="center">
+  <img src="task3_ai_workloads/task3_plots/fig8_lstm_crossover.png" alt="Figure 8: LSTM GPU vs. CPU Empirical Crossover" width="700"/>
+  <br>
+  <em>Figure 8: Empirical throughput crossover for LSTM. The CPU outperforms the GPU at batch sizes 1 and 4 due to cache residency, with the GPU taking over at batch size 8.</em>
+</p>
+
 ---
 
 ## End-to-End Pipeline Breakdown (1,000 ResNet-50 Samples, FP32)
@@ -95,6 +107,12 @@ The three representative deep learning models evaluated:
 | Device-to-Host Memory Transfer (D2H) | 0.002 | 0.018 | 0.012 |
 | **Total End-to-End Latency** | **218.47 s** | **2.94 s** | **1.34 s** |
 | **End-to-End Acceleration vs. CPU** | **1.0×** | **74.3×** | **163.1×** |
+
+<p align="center">
+  <img src="task3_ai_workloads/task3_plots/fig6_e2e_breakdown.png" alt="Figure 6: End-to-End Latency Breakdown" width="720"/>
+  <br>
+  <em>Figure 6: End-to-end execution breakdown across preprocessing, host-to-device transfer, compute, and device-to-host transfer.</em>
+</p>
 
 ---
 
@@ -241,4 +259,15 @@ All experimental runs, empirical findings, and architectural conclusions represe
 
 ---
 
-**Muhammad Tayyab** | i240613@cfd.nu.edu.pk | FAST NUCES CFD Campus | Fall 2026
+## Author
+
+### Muhammad Tayyab
+**FAST National University of Computer and Emerging Sciences (NUCES), CFD Campus**  
+*BS Computer Science*  
+Email: `mtayyabams@gmail.com`
+
+<br>
+
+<a href="https://www.linkedin.com/in/muhammad-tayyab10/" target="_blank">
+  <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+</a>
